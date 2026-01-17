@@ -1,5 +1,5 @@
 🌟 Hi, I'm Sadanand Varun
-Aspiring Data Analyst | MIS Executive | Insight Storyteller
+ Data Analyst | Insight Storyteller
 
 I’m passionate about working with data, finding hidden patterns, and turning them into meaningful insights that support business decisions.
 My strength lies in data cleaning, analysis, dashboard creation, and storytelling using Excel, SQL, and Power BI.
