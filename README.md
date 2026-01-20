@@ -15,7 +15,7 @@ Automate manual tasks using Excel formulas & Power Query
 
 🛠️ Skills
 
-Data Tools: Excel (Advanced), Power Query, Power BI
-Databases: SQL (Joins, CTEs, Window Functions, Aggregations)
-Reporting: MIS Reporting, KPI Tracking, Dashboarding
-Other: Data Cleaning, Data Modeling, Insight Writing
+Data Tools: MS Excel (Advanced), Power Query, Power BI ,
+Databases: SQL (Joins, CTEs, Window Functions, Aggregations) ,
+Reporting: MIS Reporting, KPI Tracking, Dashboarding ,
+Other: Data Cleaning, Data Modeling, Insight Writing .
